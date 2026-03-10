@@ -154,7 +154,28 @@ class MomMeViewModel @Inject constructor(
                         return@launch
                     }
                     val canBook = preCheck.data?.canBook ?: false
-                    if (!canBook) {
+                    val needsApproval = preCheck.data?.needsApproval ?: false
+
+                    if (!canBook && needsApproval) {
+                        // Auto-approve escrow for email users with generated wallets
+                        Log.d("MomMeVM", "Needs escrow approval, auto-approving...")
+                        try {
+                            val approveResult = apiService.approveEscrow()
+                            if (!approveResult.success) {
+                                _error.value = approveResult.message ?: "Failed to approve escrow."
+                                _currentStep.value = MomMeStep.ERROR
+                                return@launch
+                            }
+                            Log.d("MomMeVM", "Escrow approved: ${approveResult.data?.txHash}")
+                            // Small delay for RPC to sync
+                            kotlinx.coroutines.delay(3000)
+                        } catch (e: Exception) {
+                            Log.e("MomMeVM", "Escrow approval failed: ${e.message}")
+                            _error.value = "Failed to approve token escrow. Please try again."
+                            _currentStep.value = MomMeStep.ERROR
+                            return@launch
+                        }
+                    } else if (!canBook) {
                         _error.value = preCheck.data?.message ?: "Unable to book. Check your subscription."
                         _currentStep.value = MomMeStep.ERROR
                         return@launch

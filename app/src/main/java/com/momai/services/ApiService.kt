@@ -166,6 +166,9 @@ interface ApiService {
     @GET("booking/pre-check")
     suspend fun bookingPreCheck(): ApiResponse<BookingPreCheckResponse>
 
+    @POST("booking/approve-escrow")
+    suspend fun approveEscrow(): ApiResponse<ApproveEscrowResponse>
+
     @POST("booking/request")
     suspend fun createBookingRequest(@Body request: CreateBookingRequest): ApiResponse<BookingRequestResponse>
 

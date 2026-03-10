@@ -165,6 +165,12 @@ data class BookingPreCheckResponse(
     val code: String? = null
 )
 
+data class ApproveEscrowResponse(
+    val txHash: String? = null,
+    val walletAddress: String? = null,
+    val escrowContractAddress: String? = null
+)
+
 data class BookingRequestResponse(
     val request: BookingRequest? = null,
     val estimatedCallTime: String? = null,
