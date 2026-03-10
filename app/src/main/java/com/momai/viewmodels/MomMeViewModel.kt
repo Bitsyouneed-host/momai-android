@@ -148,15 +148,15 @@ class MomMeViewModel @Inject constructor(
                 // Pre-check: verify the user can book
                 try {
                     val preCheck = apiService.bookingPreCheck()
+                    Log.d("MomMeVM", "Pre-check result: success=${preCheck.success}, canBook=${preCheck.canBook}, needsApproval=${preCheck.needsApproval}")
+
                     if (!preCheck.success) {
                         _error.value = preCheck.message ?: "Unable to book right now."
                         _currentStep.value = MomMeStep.ERROR
                         return@launch
                     }
-                    val canBook = preCheck.data?.canBook ?: false
-                    val needsApproval = preCheck.data?.needsApproval ?: false
 
-                    if (!canBook && needsApproval) {
+                    if (!preCheck.canBook && preCheck.needsApproval) {
                         // Auto-approve escrow for email users with generated wallets
                         Log.d("MomMeVM", "Needs escrow approval, auto-approving...")
                         try {
@@ -175,8 +175,8 @@ class MomMeViewModel @Inject constructor(
                             _currentStep.value = MomMeStep.ERROR
                             return@launch
                         }
-                    } else if (!canBook) {
-                        _error.value = preCheck.data?.message ?: "Unable to book. Check your subscription."
+                    } else if (!preCheck.canBook) {
+                        _error.value = preCheck.message ?: "Unable to book. Check your subscription."
                         _currentStep.value = MomMeStep.ERROR
                         return@launch
                     }

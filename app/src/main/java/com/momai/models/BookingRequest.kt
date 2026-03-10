@@ -157,7 +157,9 @@ data class RetryBookingRequest(
 )
 
 // Response DTOs
+// Note: canBook and needsApproval are top-level fields in the backend response (not inside data)
 data class BookingPreCheckResponse(
+    val success: Boolean = false,
     val canBook: Boolean = false,
     val needsApproval: Boolean = false,
     val reason: String? = null,
