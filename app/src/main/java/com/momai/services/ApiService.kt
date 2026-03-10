@@ -50,6 +50,9 @@ interface ApiService {
 
     // ==================== User Profile ====================
 
+    @DELETE("users/me")
+    suspend fun deleteAccount(): ApiResponse<MessageResponse>
+
     @GET("users/me")
     suspend fun getUserProfile(): ApiResponse<UserProfileResponse>
 

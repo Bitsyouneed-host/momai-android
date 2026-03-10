@@ -304,6 +304,38 @@ class AuthViewModel @Inject constructor(
         _authState.value = AuthState.Authenticated
     }
 
+    fun deleteAccount(onSuccess: () -> Unit, onError: (String) -> Unit) {
+        viewModelScope.launch {
+            try {
+                val response = apiService.deleteAccount()
+                if (response.success) {
+                    // Clear local state same as logout
+                    try {
+                        AppKit.disconnect(
+                            onSuccess = { Log.d(TAG, "AppKit disconnected") },
+                            onError = { error -> Log.w(TAG, "AppKit disconnect error: $error") }
+                        )
+                    } catch (e: Exception) {
+                        // AppKit may not be initialized, ignore
+                    }
+                    tokenManager.clearTokens()
+                    _currentUser.value = null
+                    _walletInfo.value = null
+                    _tokenBalance.value = null
+                    _isAuthenticated.value = false
+                    _authState.value = AuthState.Idle
+                    _authStep.value = AuthStep.EMAIL_ENTRY
+                    onSuccess()
+                } else {
+                    onError(response.error ?: response.message ?: "Failed to delete account")
+                }
+            } catch (e: Exception) {
+                Log.e(TAG, "deleteAccount failed", e)
+                onError(e.message ?: "An error occurred")
+            }
+        }
+    }
+
     fun logout() {
         viewModelScope.launch {
             try {
