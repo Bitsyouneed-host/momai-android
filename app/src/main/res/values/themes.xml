@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.MomAI" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/baby_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/baby_blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary_light</item>
+
+        <!-- Secondary brand colors -->
+        <item name="colorSecondary">@color/baby_blue_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/baby_blue_light</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary_light</item>
+
+        <!-- Tertiary brand colors -->
+        <item name="colorTertiary">@color/info</item>
+        <item name="colorOnTertiary">@color/white</item>
+
+        <!-- Error colors -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/error</item>
+        <item name="colorOnErrorContainer">@color/white</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorOnBackground">@color/text_primary_light</item>
+
+        <!-- Surface colors -->
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/text_primary_light</item>
+        <item name="colorSurfaceVariant">@color/card_light</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_light</item>
+
+        <!-- Outline colors -->
+        <item name="colorOutline">@color/divider</item>
+        <item name="colorOutlineVariant">@color/input_border</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/baby_blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Navigation bar color -->
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Window configuration -->
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+    </style>
+
+    <!-- Splash screen theme -->
+    <style name="Theme.MomAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/baby_blue</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.MomAI</item>
+    </style>
+</resources>

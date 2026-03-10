@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors - Baby Blue Theme -->
+    <color name="baby_blue">#89CFF0</color>
+    <color name="baby_blue_dark">#64B4DC</color>
+    <color name="baby_blue_light">#ADD8E6</color>
+
+    <!-- Primary Colors -->
+    <color name="primary">#89CFF0</color>
+    <color name="primary_dark">#64B4DC</color>
+    <color name="primary_light">#ADD8E6</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="background_dark">#121212</color>
+
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary_light">#000000</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+
+    <color name="text_secondary_light">#666666</color>
+    <color name="text_secondary_dark">#B3B3B3</color>
+
+    <!-- Status Colors -->
+    <color name="success">#32CD32</color>
+    <color name="error">#DC143C</color>
+    <color name="warning">#FFA500</color>
+    <color name="info">#4169E1</color>
+
+    <!-- Appointment Status Colors -->
+    <color name="status_scheduled">#89CFF0</color>
+    <color name="status_completed">#32CD32</color>
+    <color name="status_cancelled">#808080</color>
+    <color name="status_rescheduled">#FFD700</color>
+    <color name="status_no_show">#DC143C</color>
+
+    <!-- Booking Status Colors -->
+    <color name="booking_pending">#FFA500</color>
+    <color name="booking_scheduled">#89CFF0</color>
+    <color name="booking_calling">#4169E1</color>
+    <color name="booking_in_progress">#4169E1</color>
+    <color name="booking_completed">#32CD32</color>
+    <color name="booking_failed">#DC143C</color>
+    <color name="booking_cancelled">#808080</color>
+    <color name="booking_needs_retry">#FFD700</color>
+
+    <!-- Category Default Colors -->
+    <color name="category_red">#FF6B6B</color>
+    <color name="category_orange">#FFA07A</color>
+    <color name="category_yellow">#FFD93D</color>
+    <color name="category_green">#6BCB77</color>
+    <color name="category_blue">#4D96FF</color>
+    <color name="category_purple">#9D84B7</color>
+    <color name="category_pink">#FF8DC7</color>
+    <color name="category_teal">#4ECDC4</color>
+
+    <!-- Utility Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="divider_dark">#2C2C2C</color>
+
+    <color name="overlay">#80000000</color>
+    <color name="overlay_light">#40000000</color>
+
+    <!-- Button Colors -->
+    <color name="button_primary">#89CFF0</color>
+    <color name="button_secondary">#E8E8E8</color>
+    <color name="button_disabled">#CCCCCC</color>
+
+    <!-- Input Colors -->
+    <color name="input_border">#DDDDDD</color>
+    <color name="input_border_focused">#89CFF0</color>
+    <color name="input_background">#F5F5F5</color>
+
+    <!-- Card Colors -->
+    <color name="card_light">#FFFFFF</color>
+    <color name="card_dark">#1E1E1E</color>
+    <color name="card_elevated">#FFFFFF</color>
+
+    <!-- Material Design Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

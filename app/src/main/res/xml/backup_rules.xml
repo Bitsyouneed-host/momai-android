@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive data from automatic backups -->
+
+    <!-- Exclude encrypted shared preferences containing tokens -->
+    <exclude domain="sharedpref" path="mom_ai_secure_prefs.xml"/>
+
+    <!-- Exclude any database files -->
+    <exclude domain="database" path="."/>
+
+    <!-- Exclude external files -->
+    <exclude domain="external" path="."/>
+
+    <!-- Exclude files directory if it contains sensitive data -->
+    <!-- <exclude domain="file" path="."/> -->
+
+    <!-- Include other shared preferences if needed -->
+    <!-- <include domain="sharedpref" path="app_preferences.xml"/> -->
+</full-backup-content>

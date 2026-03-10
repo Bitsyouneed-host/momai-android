@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">MOM AI</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="done">Done</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="retry">Retry</string>
+    <string name="close">Close</string>
+    <string name="search">Search</string>
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_appointments">Appointments</string>
+    <string name="nav_booking">AI Booking</string>
+    <string name="nav_providers">Providers</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="two_factor_code">2FA Code</string>
+    <string name="backup_code">Backup Code</string>
+
+    <!-- Home -->
+    <string name="welcome_back">Welcome back, %1$s!</string>
+    <string name="upcoming_appointments">Upcoming Appointments</string>
+    <string name="no_upcoming_appointments">No upcoming appointments</string>
+    <string name="pending_bookings">Pending AI Bookings</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="mom_me">Mom Me</string>
+    <string name="mom_me_description">Let AI handle it for you</string>
+
+    <!-- Appointments -->
+    <string name="appointments">Appointments</string>
+    <string name="new_appointment">New Appointment</string>
+    <string name="appointment_details">Appointment Details</string>
+    <string name="appointment_title">Title</string>
+    <string name="appointment_description">Description</string>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+    <string name="location">Location</string>
+    <string name="notes">Notes</string>
+    <string name="category">Category</string>
+    <string name="provider">Provider</string>
+    <string name="reminders">Reminders</string>
+    <string name="invitees">Invitees</string>
+    <string name="recurring">Recurring</string>
+    <string name="sync_to_calendar">Sync to Calendar</string>
+    <string name="cancel_appointment">Cancel Appointment</string>
+    <string name="reschedule">Reschedule</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="mark_no_show">Mark No Show</string>
+
+    <!-- Providers -->
+    <string name="providers">Providers</string>
+    <string name="new_provider">New Provider</string>
+    <string name="provider_details">Provider Details</string>
+    <string name="provider_name">Provider Name</string>
+    <string name="business_name">Business Name</string>
+    <string name="service_type">Service Type</string>
+    <string name="address">Address</string>
+    <string name="website">Website</string>
+    <string name="operating_hours">Operating Hours</string>
+    <string name="contact_method">Preferred Contact Method</string>
+    <string name="mark_favorite">Mark as Favorite</string>
+    <string name="remove_favorite">Remove from Favorites</string>
+    <string name="search_providers">Search Providers</string>
+    <string name="my_providers">My Providers</string>
+    <string name="favorites">Favorites</string>
+
+    <!-- AI Booking -->
+    <string name="ai_booking">AI Booking</string>
+    <string name="new_booking_request">New Booking Request</string>
+    <string name="booking_details">Booking Details</string>
+    <string name="preferred_dates">Preferred Dates</string>
+    <string name="preferred_times">Preferred Times</string>
+    <string name="duration">Duration</string>
+    <string name="additional_notes">Additional Notes</string>
+    <string name="include_insurance">Include Insurance Info</string>
+    <string name="include_dob">Include Date of Birth</string>
+    <string name="include_emergency_contact">Include Emergency Contact</string>
+    <string name="ai_provider">AI Provider</string>
+    <string name="platform_calls">Platform Calls</string>
+    <string name="byok">Bring Your Own Key</string>
+    <string name="booking_status">Status</string>
+    <string name="cancel_booking">Cancel Booking</string>
+    <string name="retry_booking">Retry Booking</string>
+
+    <!-- Categories -->
+    <string name="categories">Categories</string>
+    <string name="new_category">New Category</string>
+    <string name="category_name">Category Name</string>
+    <string name="category_color">Color</string>
+    <string name="category_icon">Icon</string>
+    <string name="manage_categories">Manage Categories</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+    <string name="account">Account</string>
+    <string name="ai_settings">AI Settings</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="subscription">Subscription</string>
+    <string name="integrations">Integrations</string>
+    <string name="medical_info">Medical Information</string>
+    <string name="insurance_info">Insurance Information</string>
+    <string name="emergency_contact">Emergency Contact</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="two_factor_auth">Two-Factor Authentication</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="help">Help</string>
+    <string name="contact_support">Contact Support</string>
+
+    <!-- Subscription -->
+    <string name="subscription_free">Free Tier</string>
+    <string name="subscription_pro">Pro</string>
+    <string name="subscription_pro_plus">Pro+</string>
+    <string name="calls_remaining">Calls Remaining: %1$d</string>
+    <string name="calls_used">Calls Used: %1$d of %2$d</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="manage_subscription">Manage Subscription</string>
+    <string name="buy_call_pack">Buy Call Pack</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="apple_pay">Apple Pay</string>
+    <string name="crypto">Crypto</string>
+    <string name="link_wallet">Link Wallet</string>
+
+    <!-- Notifications -->
+    <string name="default_notification_channel_id">mom_ai_main</string>
+    <string name="notification_permission_title">Enable Notifications</string>
+    <string name="notification_permission_message">Get reminders for your appointments and updates about AI booking requests</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="email_notifications">Email Notifications</string>
+    <string name="sms_notifications">SMS Notifications</string>
+    <string name="reminder_times">Reminder Times</string>
+
+    <!-- Calendar Integration -->
+    <string name="calendar_integration">Calendar Integration</string>
+    <string name="google_calendar">Google Calendar</string>
+    <string name="apple_calendar">Apple Calendar</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="connected">Connected</string>
+    <string name="not_connected">Not Connected</string>
+    <string name="sync_appointments">Sync Appointments</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_unauthorized">You are not authorized. Please login again.</string>
+    <string name="error_not_found">Resource not found.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_validation">Please check your input and try again.</string>
+    <string name="error_email_invalid">Please enter a valid email address.</string>
+    <string name="error_password_short">Password must be at least 8 characters.</string>
+    <string name="error_passwords_dont_match">Passwords don\'t match.</string>
+    <string name="error_required_field">This field is required.</string>
+    <string name="error_phone_invalid">Please enter a valid phone number.</string>
+
+    <!-- Success Messages -->
+    <string name="success_login">Welcome back!</string>
+    <string name="success_register">Account created successfully!</string>
+    <string name="success_logout">Logged out successfully.</string>
+    <string name="success_appointment_created">Appointment created.</string>
+    <string name="success_appointment_updated">Appointment updated.</string>
+    <string name="success_appointment_deleted">Appointment deleted.</string>
+    <string name="success_provider_created">Provider added.</string>
+    <string name="success_provider_updated">Provider updated.</string>
+    <string name="success_provider_deleted">Provider deleted.</string>
+    <string name="success_booking_created">AI booking request created.</string>
+    <string name="success_booking_cancelled">Booking request cancelled.</string>
+    <string name="success_settings_updated">Settings updated.</string>
+    <string name="success_profile_updated">Profile updated.</string>
+
+    <!-- Confirmations -->
+    <string name="confirm_delete_appointment">Are you sure you want to delete this appointment?</string>
+    <string name="confirm_cancel_appointment">Are you sure you want to cancel this appointment?</string>
+    <string name="confirm_delete_provider">Are you sure you want to delete this provider?</string>
+    <string name="confirm_cancel_booking">Are you sure you want to cancel this booking request?</string>
+    <string name="confirm_logout">Are you sure you want to logout?</string>
+
+    <!-- Days of Week -->
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+
+    <!-- Time -->
+    <string name="minutes">minutes</string>
+    <string name="hours">hours</string>
+    <string name="days">days</string>
+    <string name="weeks">weeks</string>
+    <string name="months">months</string>
+
+    <!-- Empty States -->
+    <string name="empty_appointments">No appointments yet</string>
+    <string name="empty_appointments_subtitle">Tap + to create your first appointment</string>
+    <string name="empty_providers">No providers yet</string>
+    <string name="empty_providers_subtitle">Add your favorite service providers</string>
+    <string name="empty_bookings">No booking requests</string>
+    <string name="empty_bookings_subtitle">Let AI book appointments for you</string>
+    <string name="empty_search">No results found</string>
+
+    <!-- Permissions -->
+    <string name="permission_calendar_title">Calendar Access</string>
+    <string name="permission_calendar_message">MOM AI needs access to your calendar to sync appointments</string>
+    <string name="permission_notifications_title">Notifications</string>
+    <string name="permission_notifications_message">Get reminders and updates about your appointments</string>
+</resources>
